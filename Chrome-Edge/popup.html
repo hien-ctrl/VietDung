@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><title>Viết Đúng 1.2</title>
+<style>
+*{box-sizing:border-box}body{font:14px/1.45 "Segoe UI",sans-serif;margin:0;width:342px;padding:21px;color:#173a35;background:#f5f9f7}
+header,label{display:flex;align-items:center;gap:10px}header{font-size:20px;font-weight:700;margin-bottom:13px}small{font-size:12px;font-weight:500;color:#537568;margin-left:auto}
+p{margin:12px 0;color:#526863;font-size:13px}button{font:600 14px "Segoe UI";padding:11px;border:none;border-radius:9px;background:#067b63;color:white;width:100%;cursor:pointer}button:disabled{opacity:.65;cursor:default}
+button:hover{filter:brightness(1.08)}section{padding:10px 14px;border:1px solid #dae7e1;border-radius:10px;background:white}label{justify-content:space-between;padding:5px 0}input[type=checkbox]{width:16px;height:16px;accent-color:#087966}#info{font-weight:600;color:#067561}#pick{background:transparent;color:#087966;border:1px solid #b1d3c8;padding:8px;margin:10px 0 0}#off{background:transparent;color:#a64138;margin-top:4px}
+@media(prefers-color-scheme:dark){body{background:#102124;color:#ebf6f2}section{background:#172d30;border-color:#395052}p,small{color:#bcd1ca}#pick,#info{color:#83eec9}#off{color:#ffaca3}}
+</style></head><body>
+<header><img width="33" height="33" src="48.png">Viết Đúng <small>Web 1.2</small></header>
+<p id="info" role="status">Đang kiểm tra thẻ hiện tại…</p>
+<section>
+<label>Thêm dấu theo cụm<input type="checkbox" id="accents" checked></label>
+<label>Mở rộng viết tắt<input type="checkbox" id="short" checked></label>
+<label>Chính tả tiếng Anh<input type="checkbox" id="english" checked></label>
+<label>Hoàn tác bằng L trong 15 giây<input type="checkbox" id="letter" checked></label>
+<label>Tự học sau 2 lần sửa<input type="checkbox" id="learn" checked></label>
+</section>
+<input id="file" type="file" accept=".tsv" hidden><button id="pick">Nhập từ điển và ngoại lệ từ bản sao</button>
+<p>Tắt sửa trên trình duyệt trong app Windows nếu dùng tiện ích này. Chỉ bật ở thẻ cần soạn thảo. Tải lại trang để kết thúc.</p>
+<button id="run" disabled>Bật cho thẻ này</button><button id="off" hidden>Tắt tiện ích trong thẻ</button>
+<section id="pairs" hidden><strong>Từ thường sai trong thẻ</strong><div id="rows"></div>
+<p>Lưu bản sao trước khi tắt hoặc tải lại thẻ. Trong app Windows, chọn Tự học → Nhập bản sao.</p>
+<button id="export">Xuất cặp từ .tsv</button></section>
+<script src="popup.js"></script></body></html>

@@ -1,0 +1,57 @@
+﻿VIẾT ĐÚNG AI 2.0.1   |   Windows 10 và 11
+
+BẮT ĐẦU
+1. Nếu đang chạy Viết Đúng 1.0, 1.1 hoặc 2.0, nhấp phải biểu tượng của bản cũ ở khay hệ thống và chọn Thoát. Để tránh khởi chạy trùng sau khi bật máy, chỉ bật Khởi động cùng Windows ở một phiên bản.
+2. Giải nén rồi mở VietDung-AI-2.0.1.exe bằng tài khoản Windows bình thường. Bạn có thể để riêng file EXE ở thư mục cố định. Không cần cài Python. Ứng dụng dùng .NET Framework 4.8, chưa có chữ ký số.
+3. Chưa nhập khóa vẫn dùng được 4.247 quy tắc có sẵn. Gõ “toi dang hoc ” hoặc “đnag ” rồi nhấn Space. Chọn Thử câu mẫu và Sửa cả đoạn để chạy từ điển trên máy. Bạn có thể dùng cùng bộ gõ tiếng Việt.
+4. Dùng nút Thu xuống khay để tiếp tục sửa khi chuyển sang ứng dụng khác. Nhấp đúp vào biểu tượng để mở lại. Nút X đóng hẳn ứng dụng.
+
+CHỈ AI   |   Tùy chọn mới trong 2.0.1
+• Muốn AI xử lý nguyên văn bạn gõ, mở Kết nối AI, chọn một tốc độ tự động rồi bật Chỉ AI và nhấn Lưu và bật AI. Khi bật tùy chọn này, Tự sửa lỗi nhỏ trong Viết Đúng cũng bật. Bạn có thể tắt tự sửa lỗi nhỏ nếu muốn xem trước.
+• Khi Chỉ AI hoạt động, từ điển không sửa trước, không học từ gõ và không dùng để đối chiếu từ AI đề xuất. Bộ lọc dữ liệu riêng tư, ngoại lệ và kiểm tra câu trả về vẫn hoạt động. App có thể gửi cả một hoặc hai từ đủ 3 chữ cái. Lượt gọi có thể nhiều hơn.
+• Muốn sửa khi gõ bên ngoài, cần bật thêm Gửi và tự sửa ở ứng dụng khác và điền tên ứng dụng. Khi Chỉ AI hoạt động, ứng dụng ngoài danh sách không được tự sửa. Khi chuyển sang Thủ công, tùy chọn Chỉ AI sẽ tắt.
+• Nếu AI không phản hồi, chế độ Chỉ AI giữ nguyên chữ. Khi bạn tạm dừng riêng AI, ứng dụng chuyển về từ điển. Nút tạm dừng chính sẽ dừng cả hai. Muốn sửa trên máy và dùng AI cùng lúc, bỏ chọn Chỉ AI rồi lưu.
+• Thử gõ “đpẹ trai ” rồi dừng. Nếu mô hình nhận ra và đề xuất “đẹp trai”, app có thể tự áp dụng. Chữ viết hoa tên riêng và dấu chấm AI tự thêm không còn chặn cả lần sửa. Khi tự sửa, app giữ dấu kết câu ban đầu. Để áp dụng thay đổi lớn hơn, dùng Sửa với AI và duyệt đề xuất.
+• Bản vá dùng chung hồ sơ và khóa đã lưu của 2.0. Nếu bật tự khởi động ở bản 2.0, tắt tùy chọn đó rồi bật lại trong 2.0.1 để cập nhật đường dẫn.
+
+BẬT AI
+• Vào Kết nối AI, chọn dịch vụ đã cấp khóa. Nút Lấy API key mở trang của nhà cung cấp. Chỉ nhập khóa của bạn vào ô API key. Đừng gửi khóa qua chat, ảnh chụp hay tệp báo lỗi.
+• Mã mô hình có sẵn cho Gemini, OpenAI và Groq. Nút Mặc định khôi phục mã ban đầu của dịch vụ. Bạn có thể điền mã khác nếu mô hình hỗ trợ Chat Completions và đầu ra JSON theo cấu hình tương ứng.
+• Nhấn Kiểm tra để gửi một câu mẫu. Màn hình báo thời gian chờ thực tế cho lần gọi đó. Nhấn Lưu và bật AI để dùng. Dịch vụ có thể tính phí và áp dụng hạn mức riêng.
+• Khi bật Lưu khóa trên máy này, ứng dụng mã hóa cấu hình và khóa bằng Windows DPAPI theo tài khoản đang dùng. Khi tắt và nhấn Lưu, khóa chỉ dùng cho phiên hiện tại. Nút Tắt AI và xóa khóa xóa khóa khỏi Viết Đúng. Muốn thu hồi khóa thì thực hiện tại dịch vụ đã cấp.
+• Khi đổi nhà cung cấp, ô khóa được xóa để tránh gửi nhầm. Đổi thiết lập AI sẽ tạm ngừng kết nối trước đó trong phiên này. Nhớ nhấn Lưu và bật AI để xác nhận.
+
+CHỌN TỐC ĐỘ
+• Trong Viết Đúng, chọn 0,5 giây để bắt đầu kiểm tra sớm, 0,85 giây để cân bằng hoặc 1,5 giây để giảm số lần gọi khi gõ ngắt quãng. Đây là thời gian chờ trước khi gửi. Tổng thời gian còn phụ thuộc mạng và mô hình.
+• Khi tắt Chỉ AI, app ưu tiên quy tắc trên máy khi nhấn Space. AI chạy nền sau khi bạn ngừng gõ, với câu từ 3 từ và tối đa 150 ký tự. Nếu tiếp tục gõ, app bỏ phản hồi không còn phù hợp. Khi mất mạng, từ điển vẫn chạy.
+• Mặc định bạn xem trước thay đổi trong ô soạn thảo. Bật Tự sửa lỗi nhỏ trong Viết Đúng nếu muốn áp dụng trực tiếp các thay đổi gần với từ gốc. Hãy kiểm tra lại tên riêng và các từ dễ nhầm nghĩa.
+• Chọn Thủ công để chỉ gửi nội dung khi nhấn Sửa với AI hoặc Ctrl + Enter trong Viết Đúng. Thao tác này kiểm tra phần bôi đen hoặc cả ô nếu không bôi đen, tối đa 2.000 ký tự. Bạn luôn được xem trước. Nhấn Áp dụng hoặc Bỏ qua. Esc hủy gợi ý khi đang trong ô soạn thảo.
+
+GÕ TRONG ỨNG DỤNG KHÁC
+• Ở Cài đặt, bật nhóm ứng dụng muốn dùng. Ngoại lệ luôn được ưu tiên.
+• Ở Kết nối AI, chọn một tốc độ tự động rồi bật Gửi và tự sửa ở ứng dụng khác. Danh sách này độc lập với từ điển. Chỉ thêm ứng dụng bạn tin cậy, cách nhau bằng dấu phẩy. Ví dụ như notepad, winword, zalo, chrome, msedge, messenger. Có thể xem tên tiến trình ở thẻ Chi tiết của Trình quản lý tác vụ.
+• Nhấn Lưu và bật AI. Hãy thử trước trong Notepad với một câu không chứa thông tin riêng tư. Gõ xong câu, nhấn Space rồi giữ con trỏ tại chỗ. AI chỉ áp dụng thay đổi nhỏ có số từ và cấu trúc dấu câu phù hợp. Để duyệt thay đổi lớn, hãy dùng ô soạn thảo Viết Đúng.
+• Cấp quyền cho trình duyệt có thể gửi câu trên mọi trang có ô nhập được hỗ trợ, kể cả ở cửa sổ riêng tư. Chỉ cấp quyền nếu bạn chấp nhận phạm vi này. Không dùng đồng thời hai bộ tự sửa trên cùng trường văn bản.
+• Word dùng giao diện tự động hóa của Word khi khả dụng. Các ứng dụng khác dùng ô nhập chuẩn Windows hoặc giao diện trợ năng. Ô nhập web tùy biến, tài liệu chỉ đọc, ứng dụng có quyền cao hơn, ô không hỗ trợ trợ năng hoặc một số bộ gõ có thể khiến app bỏ qua lần sửa. Với giao diện trợ năng, đoạn cần thay dài hơn 95 ký tự được bỏ qua khi sửa bằng AI.
+• Nếu bạn gõ tiếp, di chuyển chuột, đổi cửa sổ hoặc đổi vị trí con trỏ khi chờ, app có thể bỏ qua kết quả để tránh ghi sai chỗ. Ứng dụng không chặn luồng nhập phím trong khi chờ API.
+
+HOÀN TÁC VÀ HỌC
+• Trong vòng 15 giây, gõ riêng chữ l thường sau dấu cách và chờ khoảng 0,45 giây. Gõ thêm l để lùi lần trước nữa. Gõ tiếp một từ bắt đầu bằng l ngay để tránh bị nhận là lệnh hoàn tác. Bạn có thể tắt chức năng phím L trong Cài đặt.
+• Ctrl + Alt + Z hoàn tác. Ctrl + Alt + F8 bật hoặc tạm dừng tự sửa. Nếu Windows không cho đăng ký hoặc phím bị trùng, các tổ hợp chỉ dùng trong app. Xem trạng thái ở Cài đặt, hoặc dùng nút Hoàn tác và menu khay hệ thống.
+• Tính năng tự học dựa trên những cặp từ sửa lặp lại và các lần hoàn tác của từ điển. Sau 3 lần, vào Tự học để duyệt gợi ý. Bạn cũng có thể thêm ngay cặp từ trong Từ điển. Không huấn luyện lại mô hình của dịch vụ và không đưa nguyên câu AI vào danh sách tự học.
+
+QUYỀN RIÊNG TƯ VÀ CHI PHÍ
+• Từ điển hoạt động trên máy. Khi dùng AI, API key được gửi trong phần xác thực HTTPS và văn bản cần kiểm tra được gửi trực tiếp tới nhà cung cấp bạn chọn. Cách dịch vụ xử lý nội dung phụ thuộc chính sách của họ.
+• Bộ lọc bỏ qua các trường được đánh dấu mật khẩu và chặn nhiều dạng OTP, số điện thoại, liên kết, email, mã lập trình và ngoại lệ. Bộ lọc không nhận diện được mọi dữ liệu riêng tư. Tạm dừng AI từ khay hệ thống hoặc dùng Thủ công trước khi nhập dữ liệu nhạy cảm. Tạm dừng trong phiên không xóa quyền đã lưu cho lần mở sau.
+• Tối đa 12 yêu cầu mỗi phút, bao gồm nút kiểm tra. App không tự gửi lại yêu cầu lỗi. Việc hủy một yêu cầu đã gửi vẫn có thể phát sinh phí. Kết quả gần đây được giữ tạm trong RAM để tái sử dụng tối đa 90 giây, giới hạn 24 mục. App không lưu lịch sử nguyên câu AI trên đĩa.
+• Dữ liệu riêng ở %LOCALAPPDATA%\VietDung. Hồ sơ ho-so-2.0.tsv chứa tùy chọn, ngoại lệ, từ điển và thống kê từ. Tệp ket-noi-2.0.bin chỉ dùng nếu lưu khóa. Khi chưa có hồ sơ 2.0, app đọc hồ sơ 1.1 nếu có và ghi thay đổi vào hồ sơ mới. Sao lưu từ điển không chứa khóa.
+• Khởi động cùng Windows do bạn bật trong Cài đặt. Trước khi di chuyển hoặc xóa file, tắt tùy chọn này và chọn Tắt AI và xóa khóa nếu đã lưu.
+
+KHẮC PHỤC
+• Khóa bị từ chối hoặc không có quyền. Kiểm tra đã chọn đúng dịch vụ và mô hình, sau đó nhấn Kiểm tra rồi Lưu và bật AI.
+• HTTP 400, 404 hoặc 422. Thử lại bằng mã mô hình mặc định hoặc chọn mã có quyền truy cập và hỗ trợ JSON.
+• Hết hạn mức. Chờ ít nhất một phút, kiểm tra hạn mức ở nhà cung cấp và cân nhắc chọn Thủ công.
+• Không sửa được trong một ứng dụng. Kiểm tra nhóm ứng dụng, danh sách cho phép và mục Ngoại lệ. Nếu ô nhập không tương thích, dán văn bản vào Viết Đúng, nhấn Ctrl + Enter, xem trước rồi sao chép lại.
+
+MÃ NGUỒN
+Mở thư mục Ma-nguon trên Windows có .NET Framework 4.8. Chạy build.cmd để biên dịch. Chạy build.cmd test rồi Test.exe để thử từ điển, lưu trữ và phản hồi HTTP mô phỏng. Các lệnh Test.exe win, winrich, winpass, winlabai và winrichlabai mở ô nhập thử riêng. Các bài wpf, winai và winrichai cần cửa sổ thử đang có tiêu điểm, hãy để yên chuột và bàn phím trong lúc thử. Nếu không có tiêu điểm, phép thử sẽ dừng để tránh gõ sai nơi. Chạy build.cmd preview rồi Preview.exe để kiểm tra giao diện với dữ liệu mẫu. Không cần API key để chạy các bài thử.

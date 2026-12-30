@@ -1,0 +1,396 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Viết Đúng 1.2" Width="992" Height="724" MinWidth="860" MinHeight="595" Background="{DynamicResource clrF4F6F6}" Foreground="{DynamicResource clr172E30}" FontFamily="Segoe UI" FontSize="14" WindowStartupLocation="CenterScreen" TextOptions.TextFormattingMode="Display" UseLayoutRounding="True" Language="vi-VN">
+<Window.Resources>
+<SolidColorBrush x:Key="clrF4F6F6" Color="#F4F6F6"/>
+<SolidColorBrush x:Key="clr172E30" Color="#172E30"/>
+<SolidColorBrush x:Key="clr183537" Color="#183537"/>
+<SolidColorBrush x:Key="clr586F73" Color="#586F73"/>
+<SolidColorBrush x:Key="clrFBFCFC" Color="#FBFCFC"/>
+<SolidColorBrush x:Key="clrDFE7E6" Color="#DFE7E6"/>
+<SolidColorBrush x:Key="clrEDF4F3" Color="#EDF4F3"/>
+<SolidColorBrush x:Key="clr275455" Color="#275455"/>
+<SolidColorBrush x:Key="clrD9E4E1" Color="#D9E4E1"/>
+<SolidColorBrush x:Key="clr087966" Color="#087966"/>
+<SolidColorBrush x:Key="clr5B7073" Color="#5B7073"/>
+<SolidColorBrush x:Key="clrF2F6F5" Color="#F2F6F5"/>
+<SolidColorBrush x:Key="clrE1F5ED" Color="#E1F5ED"/>
+<SolidColorBrush x:Key="clr006957" Color="#006957"/>
+<SolidColorBrush x:Key="clrCFDDDB" Color="#CFDDDB"/>
+<SolidColorBrush x:Key="clr0B7666" Color="#0B7666"/>
+<SolidColorBrush x:Key="clrF5F7F7" Color="#F5F7F7"/>
+<SolidColorBrush x:Key="clrDCE4E3" Color="#DCE4E3"/>
+<SolidColorBrush x:Key="clrE7ECEB" Color="#E7ECEB"/>
+<SolidColorBrush x:Key="clrE1E8E6" Color="#E1E8E6"/>
+<SolidColorBrush x:Key="clr103F39" Color="#103F39"/>
+<SolidColorBrush x:Key="clr75898B" Color="#75898B"/>
+<SolidColorBrush x:Key="clr0C7966" Color="#0C7966"/>
+<SolidColorBrush x:Key="clr51857A" Color="#51857A"/>
+<SolidColorBrush x:Key="clr066955" Color="#066955"/>
+<SolidColorBrush x:Key="clrA23C36" Color="#A23C36"/>
+<SolidColorBrush x:Key="clrFFF1F0" Color="#FFF1F0"/>
+<SolidColorBrush x:Key="clr5A7475" Color="#5A7475"/>
+<SolidColorBrush x:Key="clrWhite" Color="White"/>
+ <Style TargetType="ListBoxItem">
+  <Setter Property="Foreground" Value="{DynamicResource clr172E30}"/><Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+  <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ListBoxItem"><Border x:Name="bg" Background="Transparent"><ContentPresenter HorizontalAlignment="Stretch"/></Border><ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="bg" Property="Background" Value="{DynamicResource clrF2F6F5}"/></Trigger></ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+ </Style>
+ 
+ 
+ <Style TargetType="TextBlock">
+  <Setter Property="VerticalAlignment" Value="Center"/>
+ </Style>
+ <Style x:Key="mutedText" TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+  <Setter Property="Foreground" Value="{DynamicResource clr586F73}"/><Setter Property="FontSize" Value="13"/>
+ </Style>
+ <Style x:Key="title" TargetType="TextBlock" BasedOn="{StaticResource {x:Type TextBlock}}">
+  <Setter Property="FontSize" Value="18"/><Setter Property="FontWeight" Value="SemiBold"/>
+ </Style>
+ <Style x:Key="card" TargetType="Border">
+  <Setter Property="Background" Value="{DynamicResource clrWhite}"/><Setter Property="CornerRadius" Value="15"/>
+  <Setter Property="BorderThickness" Value="1"/><Setter Property="BorderBrush" Value="{DynamicResource clrDFE7E6}"/><Setter Property="Padding" Value="22,18"/>
+ </Style>
+ <Style TargetType="Button">
+  <Setter Property="Height" Value="38"/><Setter Property="Padding" Value="15,0"/>
+  <Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Foreground" Value="{DynamicResource clr275455}"/>
+  <Setter Property="Cursor" Value="Hand"/><Setter Property="Background" Value="{DynamicResource clrEDF4F3}"/>
+  <Setter Property="BorderThickness" Value="0"/><Setter Property="BorderBrush" Value="{DynamicResource clrD9E4E1}"/>
+  <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button">
+    <Border x:Name="face" CornerRadius="8" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="{TemplateBinding BorderThickness}" Padding="{TemplateBinding Padding}">
+     <ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center" RecognizesAccessKey="True"/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="face" Property="Opacity" Value="0.76"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="face" Property="Opacity" Value="0.6"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter TargetName="face" Property="Opacity" Value="0.35"/></Trigger>
+    </ControlTemplate.Triggers>
+  </ControlTemplate></Setter.Value></Setter>
+ </Style>
+ <Style x:Key="primary" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}"><Setter Property="Background" Value="#087962"/><Setter Property="Foreground" Value="#FFFFFF"/></Style>
+ <Style x:Key="link" TargetType="Button" BasedOn="{StaticResource {x:Type Button}}"><Setter Property="Background" Value="Transparent"/><Setter Property="Foreground" Value="{DynamicResource clr087966}"/><Setter Property="FontSize" Value="13"/><Setter Property="Padding" Value="8,0"/><Setter Property="Height" Value="32"/></Style>
+ <Style x:Key="nav" TargetType="RadioButton">
+  <Setter Property="FontWeight" Value="SemiBold"/><Setter Property="Foreground" Value="{DynamicResource clr5B7073}"/><Setter Property="Cursor" Value="Hand"/>
+  <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="RadioButton">
+    <Border x:Name="bg" Padding="14,10" CornerRadius="10" Background="Transparent"><ContentPresenter VerticalAlignment="Center" HorizontalAlignment="Center"/></Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="bg" Property="Background" Value="{DynamicResource clrF2F6F5}"/></Trigger>
+     <Trigger Property="IsChecked" Value="True"><Setter TargetName="bg" Property="Background" Value="{DynamicResource clrE1F5ED}"/><Setter Property="Foreground" Value="{DynamicResource clr006957}"/></Trigger>
+    </ControlTemplate.Triggers>
+  </ControlTemplate></Setter.Value></Setter>
+ </Style>
+ <Style TargetType="CheckBox">
+  <Setter Property="Cursor" Value="Hand"/><Setter Property="VerticalAlignment" Value="Center"/>
+  <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="CheckBox">
+   <Border Width="46" Height="26" x:Name="track" Background="#AEBBBD" CornerRadius="14" Padding="3">
+     <Ellipse x:Name="thumb" HorizontalAlignment="Left" Fill="#FFFFFF" Width="20" Height="20"/>
+   </Border>
+   <ControlTemplate.Triggers>
+    <Trigger Property="IsChecked" Value="True"><Setter Property="Background" TargetName="track" Value="#08836E"/><Setter Property="HorizontalAlignment" TargetName="thumb" Value="Right"/></Trigger>
+    <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="track" Property="Opacity" Value="0.83"/></Trigger>
+   </ControlTemplate.Triggers>
+  </ControlTemplate></Setter.Value></Setter>
+ </Style>
+ <Style TargetType="TextBox">
+  <Setter Property="Foreground" Value="{DynamicResource clr183537}"/><Setter Property="CaretBrush" Value="{DynamicResource clr0B7666}"/><Setter Property="Background" Value="{DynamicResource clrWhite}"/>
+  <Setter Property="VerticalContentAlignment" Value="Center"/><Setter Property="Padding" Value="10,8"/>
+  <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="TextBox">
+   <Border x:Name="line" BorderThickness="1" BorderBrush="{DynamicResource clrCFDDDB}" CornerRadius="8" Background="{TemplateBinding Background}">
+    <ScrollViewer x:Name="PART_ContentHost" VerticalAlignment="Stretch" Margin="1"/>
+   </Border>
+   <ControlTemplate.Triggers><Trigger Property="IsKeyboardFocusWithin" Value="True"><Setter TargetName="line" Property="BorderBrush" Value="#0A8C75"/></Trigger></ControlTemplate.Triggers>
+  </ControlTemplate></Setter.Value></Setter>
+ </Style>
+ <Style x:Key="key" TargetType="Border"><Setter Property="Background" Value="{DynamicResource clrF5F7F7}"/><Setter Property="CornerRadius" Value="5"/><Setter Property="BorderThickness" Value="1,1,1,2"/><Setter Property="BorderBrush" Value="{DynamicResource clrDCE4E3}"/><Setter Property="Padding" Value="8,3"/><Setter Property="Margin" Value="0,0,5,0"/><Setter Property="TextElement.FontWeight" Value="SemiBold"/><Setter Property="TextElement.FontSize" Value="12"/></Style>
+ <Style x:Key="separator" TargetType="Border"><Setter Property="Height" Value="1"/><Setter Property="Background" Value="{DynamicResource clrE7ECEB}"/></Style>
+</Window.Resources>
+<Grid Background="{DynamicResource clrF4F6F6}">
+<Grid.RowDefinitions><RowDefinition Height="76"/><RowDefinition/><RowDefinition Height="40"/></Grid.RowDefinitions>
+<Border Background="{DynamicResource clrWhite}" BorderBrush="{DynamicResource clrE1E8E6}" BorderThickness="0,0,0,1" Padding="28,0">
+ <DockPanel LastChildFill="False">
+  <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+   <Image Name="Mark" Width="40" Height="40" RenderOptions.BitmapScalingMode="HighQuality"/>
+   <TextBlock Text="Viết Đúng" FontSize="22" Margin="11,0,0,2" FontWeight="Bold" Foreground="{DynamicResource clr103F39}"/><Border CornerRadius="5" Background="{DynamicResource clrEDF4F3}" Padding="7,2" Margin="9,4,0,0" VerticalAlignment="Center"><TextBlock Text="1.2" FontWeight="SemiBold" FontSize="12" Foreground="{DynamicResource clr275455}"/></Border>
+  </StackPanel>
+  <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+   <RadioButton Name="HomeTab" Content="Tổng quan" IsChecked="True" Style="{StaticResource nav}"/>
+   <RadioButton Name="LearnTab" Content="Tự học" Style="{StaticResource nav}" Margin="5,0,0,0"/>
+   <RadioButton Name="DictTab" Content="Từ điển" Style="{StaticResource nav}" Margin="5,0"/>
+   <RadioButton Name="SkipTab" Content="Ngoại lệ" Style="{StaticResource nav}" Margin="0,0,5,0"/>
+   <RadioButton Name="PrefsTab" Content="Cài đặt" Style="{StaticResource nav}"/>
+  </StackPanel>
+ </DockPanel>
+</Border>
+<Grid Grid.Row="1" Margin="28,22,28,0">
+ <Grid Name="Home">
+  <Grid.RowDefinitions><RowDefinition Height="124"/><RowDefinition Height="18"/><RowDefinition/></Grid.RowDefinitions>
+  <Border Name="Banner" CornerRadius="16" Background="#0B5048" Padding="26,0">
+   <Grid>
+    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <StackPanel VerticalAlignment="Center">
+     <StackPanel Orientation="Horizontal">
+      <TextBlock Foreground="#FFFFFF" FontSize="25" FontWeight="SemiBold" Text="Tự sửa khi gõ"/>
+      <Border Background="#24FFFFFF" CornerRadius="14" Padding="10,4" Margin="15,3,0,0" VerticalAlignment="Center">
+       <StackPanel Orientation="Horizontal"><Ellipse Name="Dot" Width="7" Height="7" Fill="#9FF5BA" Margin="0,1,7,0"/><TextBlock Name="StateText" Text="Đang bật" Foreground="#FFFFFF" FontWeight="SemiBold" FontSize="12"/></StackPanel>
+      </Border>
+     </StackPanel>
+     <TextBlock Name="Detail" Text="Nhấn Space sau mỗi từ để sửa lỗi trong các ô nhập được hỗ trợ." Foreground="#DEF2EF" FontSize="14" Margin="0,9,0,0" TextWrapping="Wrap"/>
+    </StackPanel>
+    <CheckBox Grid.Column="1" Name="Power" AutomationProperties.Name="Tự sửa khi gõ" ToolTip="Bật hoặc tạm dừng" Margin="20,0,4,0" IsChecked="True">
+     <CheckBox.Template><ControlTemplate TargetType="CheckBox">
+      <Border Background="#9FB1B1" Name="track" CornerRadius="24" Width="76" Height="42" Padding="5">
+       <Border Name="thumb" Width="32" CornerRadius="16" HorizontalAlignment="Left" Background="#FFFFFF">
+        <Path Name="tick" StrokeThickness="2.7" Stroke="#076355" StrokeStartLineCap="Round" StrokeEndLineCap="Round" StrokeLineJoin="Round" HorizontalAlignment="Center" VerticalAlignment="Center" Data="M1,8 L6,13 L16,2" Visibility="Hidden"/>
+       </Border>
+      </Border>
+      <ControlTemplate.Triggers>
+       <Trigger Property="IsChecked" Value="True"><Setter TargetName="track" Property="Background" Value="#72E6AC"/><Setter Property="HorizontalAlignment" TargetName="thumb" Value="Right"/><Setter TargetName="tick" Property="Visibility" Value="Visible"/></Trigger>
+       <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="track" Property="Opacity" Value="0.86"/></Trigger>
+      </ControlTemplate.Triggers>
+     </ControlTemplate></CheckBox.Template>
+    </CheckBox>
+   </Grid>
+  </Border>
+  <Grid Grid.Row="2">
+   <Grid.ColumnDefinitions><ColumnDefinition Width="1.72*"/><ColumnDefinition Width="18"/><ColumnDefinition Width="1*"/></Grid.ColumnDefinitions>
+   <Border Style="{StaticResource card}">
+    <Grid>
+     <Grid.RowDefinitions><RowDefinition Height="34"/><RowDefinition Height="14"/><RowDefinition/><RowDefinition Height="40"/><RowDefinition Height="44"/></Grid.RowDefinitions>
+     <TextBlock Text="Soạn thảo" Style="{StaticResource title}"/>
+     <Button Name="Example" Content="Thử câu mẫu" Style="{StaticResource link}" HorizontalAlignment="Right"/>
+     <Grid Grid.Row="2">
+      <TextBox Name="Editor" FontSize="18" TextWrapping="Wrap" Background="{DynamicResource clrFBFCFC}" AcceptsReturn="True" VerticalContentAlignment="Top" Padding="14,12" VerticalScrollBarVisibility="Auto" MaxLength="60000" AutomationProperties.Name="Gõ thử hoặc dán văn bản"/>
+      <TextBlock Name="Placeholder" Margin="17,14,12,0" Foreground="{DynamicResource clr75898B}" IsHitTestVisible="False" VerticalAlignment="Top" TextWrapping="Wrap" FontSize="16" Text="Thử gõ “toi dang hoc” rồi nhấn phím cách…"/>
+     </Grid>
+     <TextBlock Name="EditorMessage" Grid.Row="3" Text="Sửa cả đoạn bằng nút bên dưới." Style="{StaticResource mutedText}" TextTrimming="CharacterEllipsis"/>
+     <DockPanel Grid.Row="4" LastChildFill="False">
+      <Button Name="Correct" Style="{StaticResource primary}" Content="Sửa cả đoạn"/>
+      <Button Name="Copy" Content="Sao chép" Margin="8,0,0,0"/>
+      <Button Name="Revert" DockPanel.Dock="Right" Style="{StaticResource link}" Content="Hoàn tác" IsEnabled="False"/>
+     </DockPanel>
+    </Grid>
+   </Border>
+   <Border Grid.Column="2" Style="{StaticResource card}">
+    <Grid>
+     <Grid.RowDefinitions><RowDefinition Height="34"/><RowDefinition/><RowDefinition Height="1"/><RowDefinition/><RowDefinition Height="48"/></Grid.RowDefinitions>
+     <StackPanel Orientation="Horizontal">
+      <TextBlock FontFamily="Segoe MDL2 Assets" Foreground="{DynamicResource clr0C7966}" FontSize="20" Text="&#xE765;" Margin="0,2,10,0"/>
+      <TextBlock Text="Thao tác nhanh" Style="{StaticResource title}"/>
+     </StackPanel>
+     <StackPanel Grid.Row="1" VerticalAlignment="Center">
+       <StackPanel Orientation="Horizontal">
+        <Border Style="{StaticResource key}"><TextBlock Text="L" FontSize="15" Margin="2,0"/></Border>
+        <TextBlock Text="Hoàn tác từng lần" Margin="5,0,0,0" FontWeight="SemiBold"/>
+       </StackPanel>
+       <TextBlock Name="Timer" TextWrapping="Wrap" Style="{StaticResource mutedText}" Margin="0,6,0,0" Text="Nhấn L riêng trong 15 giây. Nhấn tiếp để lùi thêm một lần."/>
+     </StackPanel>
+     <Border Grid.Row="2" Style="{StaticResource separator}"/>
+     <StackPanel Grid.Row="3" VerticalAlignment="Center">
+       <TextBlock Name="LearnCount" Text="Tự học" FontWeight="SemiBold" TextTrimming="CharacterEllipsis"/>
+       <Button Name="Review" HorizontalAlignment="Left" Style="{StaticResource link}" Content="Xem từ thường sai  →" Padding="0"/>
+     </StackPanel>
+     <Button Name="Tray" Grid.Row="4" VerticalAlignment="Bottom" ToolTip="Nhấp đúp vào biểu tượng ở khay hệ thống để mở lại">
+      <StackPanel Orientation="Horizontal"><TextBlock FontFamily="Segoe MDL2 Assets" Text="&#xE74B;" Margin="0,2,9,0"/><TextBlock Text="Thu xuống khay"/></StackPanel>
+     </Button>
+    </Grid>
+   </Border>
+  </Grid>
+ </Grid>
+ <Grid Name="Dict" Visibility="Collapsed">
+  <Grid.RowDefinitions><RowDefinition Height="128"/><RowDefinition Height="16"/><RowDefinition/></Grid.RowDefinitions>
+  <Border Style="{StaticResource card}" Padding="22,14">
+   <Grid>
+    <Grid.RowDefinitions><RowDefinition Height="34"/><RowDefinition Height="12"/><RowDefinition Height="40"/></Grid.RowDefinitions>
+    <TextBlock Text="Thêm từ riêng" Style="{StaticResource title}"/>
+    <TextBlock Name="Hint" HorizontalAlignment="Right" Style="{StaticResource mutedText}" Text="Từ 1 đến 4 tiếng, chỉ dùng chữ cái và dấu cách."/>
+    <Grid Grid.Row="2">
+     <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="42"/><ColumnDefinition/><ColumnDefinition Width="118"/></Grid.ColumnDefinitions>
+     <Grid><TextBox Name="Source" MaxLength="40" AutomationProperties.Name="Từ hay gõ sai"/><TextBlock IsHitTestVisible="False" Name="PH1" Margin="14,0,0,0" Style="{StaticResource mutedText}" Text="Bạn hay gõ, ví dụ  thik"/></Grid>
+     <TextBlock Grid.Column="1" Text="→" HorizontalAlignment="Center" FontSize="19" Foreground="{DynamicResource clr51857A}"/>
+     <Grid Grid.Column="2"><TextBox Name="Dest" MaxLength="48" AutomationProperties.Name="Thay bằng"/><TextBlock IsHitTestVisible="False" Name="PH2" Margin="14,0,0,0" Style="{StaticResource mutedText}" Text="Thay bằng  thích"/></Grid>
+     <Button Grid.Column="3" Name="Add" Content="Thêm từ" Style="{StaticResource primary}" Margin="12,0,0,0"/>
+    </Grid>
+   </Grid>
+  </Border>
+  <Border Grid.Row="2" Style="{StaticResource card}">
+   <Grid>
+    <Grid.RowDefinitions><RowDefinition Height="40"/><RowDefinition Height="12"/><RowDefinition/></Grid.RowDefinitions>
+    <StackPanel Orientation="Horizontal">
+     <RadioButton Name="Own" Style="{StaticResource nav}" Content="Từ của tôi" IsChecked="True"/>
+     <RadioButton Name="All" Margin="5,0,0,0" Style="{StaticResource nav}" Content="Từ có sẵn"/>
+    </StackPanel>
+    <Grid HorizontalAlignment="Right" Width="240"><TextBox Name="Search" AutomationProperties.Name="Tìm từ"/><TextBlock Name="PH3" IsHitTestVisible="False" Style="{StaticResource mutedText}" Text="Tìm từ trong danh sách…" Margin="14,0,0,0"/></Grid>
+    <ListBox Grid.Row="2" Name="Entries" BorderThickness="0" Background="Transparent" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.VirtualizationMode="Recycling">
+     <ListBox.ItemTemplate><DataTemplate>
+      <Border BorderThickness="0,0,0,1" BorderBrush="{DynamicResource clrE7ECEB}" Padding="10,8">
+       <Grid>
+        <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="42"/><ColumnDefinition/><ColumnDefinition Width="125"/><ColumnDefinition Width="58"/></Grid.ColumnDefinitions>
+        <TextBlock Text="{Binding From}" TextTrimming="CharacterEllipsis"/>
+        <TextBlock Text="→" Grid.Column="1" Foreground="#6B8581"/>
+        <TextBlock Text="{Binding To}" Grid.Column="2" FontWeight="SemiBold" Foreground="{DynamicResource clr066955}" TextTrimming="CharacterEllipsis"/>
+        <TextBlock Text="{Binding Group}" Grid.Column="3" Style="{StaticResource mutedText}"/>
+        <Button Content="Xóa" Tag="Remove" Grid.Column="4" Height="28" Foreground="{DynamicResource clrA23C36}" Background="{DynamicResource clrFFF1F0}" Padding="5,0">
+         <Button.Style><Style TargetType="Button" BasedOn="{StaticResource {x:Type Button}}"><Setter Property="Visibility" Value="Hidden"/><Style.Triggers><DataTrigger Binding="{Binding Group}" Value="Từ điển riêng"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></Button.Style>
+        </Button>
+       </Grid>
+      </Border>
+     </DataTemplate></ListBox.ItemTemplate>
+    </ListBox>
+    <TextBlock Name="Empty" Grid.Row="2" Text="Các từ bạn thêm sẽ hiện ở đây." HorizontalAlignment="Center" Style="{StaticResource mutedText}" FontSize="15"/>
+   </Grid>
+  </Border>
+ </Grid>
+ <Grid Name="Study" Visibility="Collapsed">
+  <Grid.RowDefinitions><RowDefinition Height="97"/><RowDefinition Height="12"/><RowDefinition/><RowDefinition Height="12"/><RowDefinition Height="98"/></Grid.RowDefinitions>
+  <Border Grid.Row="4" Style="{StaticResource card}" Padding="22,10">
+   <Grid>
+    <Grid.RowDefinitions><RowDefinition Height="28"/><RowDefinition/></Grid.RowDefinitions>
+    <TextBlock Name="TrackNote" Text="Nếu ô nhập không hỗ trợ, hãy ghi nhận một lần sửa ở đây." FontSize="13" Foreground="{DynamicResource clr087966}" TextTrimming="CharacterEllipsis" FontWeight="SemiBold"/>
+    <Grid Grid.Row="1" VerticalAlignment="Center">
+     <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="40"/><ColumnDefinition/><ColumnDefinition Width="15"/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+     <TextBox Name="Wrong" Height="36" MaxLength="40" AutomationProperties.Name="Từ bạn gõ sai"/>
+     <TextBlock Name="WrongHint" Text="Từ gõ sai" Foreground="{DynamicResource clr75898B}" Margin="12,0" IsHitTestVisible="False"/>
+     <TextBlock Grid.Column="1" Text="→" HorizontalAlignment="Center" Foreground="{DynamicResource clr51857A}"/>
+     <TextBox Grid.Column="2" Name="RightWord" Height="36" MaxLength="48" AutomationProperties.Name="Cách bạn sửa"/>
+     <TextBlock Grid.Column="2" Name="RightHint" Text="Cách sửa đúng" Foreground="{DynamicResource clr75898B}" Margin="12,0" IsHitTestVisible="False"/>
+     <Button Grid.Column="4" Name="AddOccurrence" Height="36" Content="Ghi nhận 1 lần" Style="{StaticResource primary}"/>
+    </Grid>
+   </Grid>
+  </Border>
+  <Border Style="{StaticResource card}" Padding="20,13">
+   <DockPanel>
+    <CheckBox Name="Learn" DockPanel.Dock="Right" Margin="25,0,4,0" AutomationProperties.Name="Tự học từ lần sửa của tôi"/>
+    <StackPanel VerticalAlignment="Center">
+     <TextBlock Text="Học sau 2 lần bạn sửa" Style="{StaticResource title}"/>
+     <TextBlock Text="Lần đầu, Từ thường sai hiện 1/2. Lần thứ hai, chọn Ghi nhớ trong Chờ duyệt để app tự sửa từ đó về sau." Margin="0,6,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/>
+    </StackPanel>
+   </DockPanel>
+  </Border>
+  <Border Style="{StaticResource card}" Grid.Row="2">
+   <Grid>
+    <Grid.RowDefinitions><RowDefinition Height="42"/><RowDefinition Height="8"/><RowDefinition/><RowDefinition Height="44"/></Grid.RowDefinitions>
+    <StackPanel Orientation="Horizontal">
+     <RadioButton Name="Suggestions" Content="Chờ duyệt" Style="{StaticResource nav}"/>
+     <RadioButton Name="AllStats" IsChecked="True" Content="Từ thường sai" Margin="6,0,0,0" Style="{StaticResource nav}"/>
+    </StackPanel>
+    <Button Name="ClearStats" Style="{StaticResource link}" HorizontalAlignment="Right" Content="Xóa thống kê" Foreground="{DynamicResource clrA23C36}"/>
+    <ListBox Grid.Row="2" Name="Stats" Background="Transparent" BorderThickness="0" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled" VirtualizingPanel.VirtualizationMode="Recycling">
+     <ListBox.ItemTemplate><DataTemplate>
+      <Border BorderThickness="0,0,0,1" BorderBrush="{DynamicResource clrE7ECEB}" Padding="6,10">
+       <Grid><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="33"/><ColumnDefinition/><ColumnDefinition Width="139"/><ColumnDefinition Width="186"/></Grid.ColumnDefinitions>
+        <TextBlock Text="{Binding From}" TextTrimming="CharacterEllipsis" ToolTip="{Binding From}"/>
+        <TextBlock Grid.Column="1" Foreground="{DynamicResource clr51857A}" Text="→"/>
+        <TextBlock Text="{Binding To}" Grid.Column="2" Foreground="{DynamicResource clr006957}" FontWeight="SemiBold" TextTrimming="CharacterEllipsis" ToolTip="{Binding To}"/>
+        <TextBlock Grid.Column="3" Text="{Binding Summary}" ToolTip="{Binding Details}" Style="{StaticResource mutedText}"/>
+        <StackPanel Grid.Column="4" Orientation="Horizontal" HorizontalAlignment="Right">
+         <Button Height="32" Content="{Binding Caption}" Tag="Accept" Padding="11,0" Style="{StaticResource primary}"/>
+         <Button Content="Bỏ qua" Tag="Ignore" Margin="8,0,0,0" Style="{StaticResource link}"/>
+         <StackPanel.Style><Style TargetType="StackPanel"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><DataTrigger Binding="{Binding Ready}" Value="True"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></StackPanel.Style>
+        </StackPanel>
+       </Grid>
+      </Border>
+     </DataTemplate></ListBox.ItemTemplate>
+    </ListBox>
+    <StackPanel Grid.Row="2" Name="Blank" HorizontalAlignment="Center" VerticalAlignment="Center">
+     <TextBlock FontFamily="Segoe MDL2 Assets" FontSize="30" Text="&#xE8F1;" Foreground="{DynamicResource clr0C7966}" HorizontalAlignment="Center"/>
+     <TextBlock Name="BlankLabel" Text="Chưa có từ cần duyệt" HorizontalAlignment="Center" FontSize="16" FontWeight="SemiBold" Margin="0,11,0,5"/>
+     <TextBlock Name="BlankNote" HorizontalAlignment="Center" Style="{StaticResource mutedText}" Text="Các đề xuất sẽ xuất hiện tại đây."/>
+    </StackPanel>
+    <DockPanel Grid.Row="3" LastChildFill="False">
+     <Button Name="Backup" Content="Sao lưu" Height="34" VerticalAlignment="Bottom"/>
+     <Button Name="Import" Content="Nhập bản sao" Margin="8,0,0,0" Height="34" VerticalAlignment="Bottom"/>
+     <TextBlock Name="StudyNote" Style="{StaticResource mutedText}" DockPanel.Dock="Right" Margin="0,10,0,0" MaxWidth="450" TextTrimming="CharacterEllipsis" Text="Bản sao gồm từ điển riêng, ngoại lệ và thống kê."/>
+    </DockPanel>
+   </Grid>
+  </Border>
+ </Grid>
+ <Grid Name="Skip" Visibility="Collapsed">
+<Grid.RowDefinitions><RowDefinition Height="99"/><RowDefinition Height="16"/><RowDefinition/></Grid.RowDefinitions>
+<Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="16"/><ColumnDefinition/></Grid.ColumnDefinitions>
+<Border Style="{StaticResource card}" Grid.ColumnSpan="3" Padding="22,8">
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Code" Margin="6,0,0,0" AutomationProperties.Name="Bỏ qua mã lập trình"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Bỏ qua mã lập trình" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="Bỏ qua một số trình viết mã, cú pháp thường gặp và đoạn nằm trong dấu nháy ngược." Margin="0,2,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/></StackPanel></DockPanel>
+</Border>
+<Border Grid.Column="0" Grid.Row="2" Style="{StaticResource card}">
+<Grid><Grid.RowDefinitions><RowDefinition Height="33"/><RowDefinition Height="42"/><RowDefinition Height="52"/><RowDefinition/></Grid.RowDefinitions>
+<TextBlock Style="{StaticResource title}" Text="Từ và tên riêng"/>
+<TextBlock Grid.Row="1" Style="{StaticResource mutedText}" TextWrapping="Wrap" Text="Giữ nguyên tên hoặc từ bạn không muốn app sửa. Thêm từng từ, không phân biệt hoa thường."/>
+<DockPanel Grid.Row="2" VerticalAlignment="Center"><Button Name="PlusNames" Content="Thêm" Style="{StaticResource primary}" DockPanel.Dock="Right" Margin="8,0,0,0"/>
+<Grid><TextBox Name="InputNames" MaxLength="72" AutomationProperties.Name="Từ và tên riêng"/><TextBlock Style="{StaticResource mutedText}" Name="HelpNames" IsHitTestVisible="False" Margin="13,0,0,0" Text="Ví dụ  Mik"/></Grid></DockPanel>
+<ListBox Name="Names" Grid.Row="3" Background="Transparent" BorderThickness="0" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+<ListBox.ItemTemplate><DataTemplate><DockPanel Margin="0,4"><Button DockPanel.Dock="Right" Style="{StaticResource link}" Tag="Names" Content="Bỏ" Foreground="{DynamicResource clrA23C36}"/><TextBlock Text="{Binding}" TextTrimming="CharacterEllipsis"/></DockPanel></DataTemplate></ListBox.ItemTemplate></ListBox>
+<TextBlock Grid.Row="3" Style="{StaticResource mutedText}" HorizontalAlignment="Center" Name="EmptyNames" Text="Chưa có ngoại lệ"/>
+</Grid>
+</Border>
+<Border Grid.Column="2" Grid.Row="2" Style="{StaticResource card}">
+<Grid><Grid.RowDefinitions><RowDefinition Height="33"/><RowDefinition Height="42"/><RowDefinition Height="52"/><RowDefinition/></Grid.RowDefinitions>
+<TextBlock Style="{StaticResource title}" Text="Ứng dụng bỏ qua"/>
+<TextBlock Grid.Row="1" Style="{StaticResource mutedText}" TextWrapping="Wrap" Text="Nhập tên tiến trình trong Task Manager. App sẽ không sửa hoặc học trong ứng dụng này."/>
+<DockPanel Grid.Row="2" VerticalAlignment="Center"><Button Name="PlusApps" Content="Thêm" Style="{StaticResource primary}" DockPanel.Dock="Right" Margin="8,0,0,0"/>
+<Grid><TextBox Name="InputApps" MaxLength="72" AutomationProperties.Name="Ứng dụng bỏ qua"/><TextBlock Style="{StaticResource mutedText}" Name="HelpApps" IsHitTestVisible="False" Margin="13,0,0,0" Text="Ví dụ  chrome.exe"/></Grid></DockPanel>
+<ListBox Name="Apps" Grid.Row="3" Background="Transparent" BorderThickness="0" HorizontalContentAlignment="Stretch" ScrollViewer.HorizontalScrollBarVisibility="Disabled">
+<ListBox.ItemTemplate><DataTemplate><DockPanel Margin="0,4"><Button DockPanel.Dock="Right" Style="{StaticResource link}" Tag="Apps" Content="Bỏ" Foreground="{DynamicResource clrA23C36}"/><TextBlock Text="{Binding}" TextTrimming="CharacterEllipsis"/></DockPanel></DataTemplate></ListBox.ItemTemplate></ListBox>
+<TextBlock Grid.Row="3" Style="{StaticResource mutedText}" HorizontalAlignment="Center" Name="EmptyApps" Text="Chưa có ngoại lệ"/>
+</Grid>
+</Border>
+</Grid>
+<Grid Name="Prefs" Visibility="Collapsed">
+ <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+ <Grid>
+  <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="16"/><ColumnDefinition/></Grid.ColumnDefinitions>
+  <Border Style="{StaticResource card}">
+   <StackPanel><StackPanel Margin="0,0,0,8"><TextBlock Text="Quy tắc sửa" Style="{StaticResource title}" Margin="0,0,0,8"/><Border Style="{StaticResource separator}"/></StackPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Typos" Margin="6,0,0,0" AutomationProperties.Name="Lỗi gõ phím"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Lỗi gõ phím" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="đnag → đang, khôgn → không" Margin="0,2,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/></StackPanel></DockPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Context" Margin="6,0,0,0" AutomationProperties.Name="Ngữ cảnh tiếng Việt"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Ngữ cảnh tiếng Việt" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="uống sửa → uống sữa, suy nghỉ → suy nghĩ" Margin="0,2,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/></StackPanel></DockPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Accents" Margin="6,0,0,0" AutomationProperties.Name="Thêm dấu theo cụm từ"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Thêm dấu theo cụm từ" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="toi dang hoc → tôi đang học" Margin="0,2,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/></StackPanel></DockPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Shortcuts" Margin="6,0,0,0" AutomationProperties.Name="Mở rộng viết tắt"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Mở rộng viết tắt" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="đc → được, kh → không, mik → mình" Margin="0,2,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/></StackPanel></DockPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="English" Margin="6,0,0,0" AutomationProperties.Name="Chính tả tiếng Anh"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Chính tả tiếng Anh" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="teh → the, recieve → receive" Margin="0,2,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/></StackPanel></DockPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="UseL" Margin="6,0,0,0" AutomationProperties.Name="Hoàn tác bằng phím L"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Hoàn tác bằng phím L" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="Nhấn l riêng sau dấu cách và chờ 0,45 giây. Gõ tiếp thành từ để giữ chữ l." Margin="0,2,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/></StackPanel></DockPanel>
+<Border Style="{StaticResource separator}" Margin="0,7"/>
+<TextBlock Name="Hotkeys" Style="{StaticResource mutedText}" TextWrapping="Wrap" Text="Ctrl + Alt + F8 bật hoặc tắt tự sửa. Ctrl + Alt + Z hoàn tác."/>
+   </StackPanel>
+  </Border>
+  <Border Grid.Column="2" Style="{StaticResource card}">
+   <StackPanel><StackPanel Margin="0,0,0,8"><TextBlock Text="Giao diện và khởi động" Style="{StaticResource title}" Margin="0,0,0,8"/><Border Style="{StaticResource separator}"/></StackPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Dark" Margin="6,0,0,0" AutomationProperties.Name="Giao diện tối"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Giao diện tối" FontWeight="SemiBold" TextWrapping="Wrap"/></StackPanel></DockPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Startup" Margin="6,0,0,0" AutomationProperties.Name="Mở cùng Windows"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Mở cùng Windows" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="Chạy ở khay hệ thống khi bạn đăng nhập." Margin="0,2,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/></StackPanel></DockPanel>
+<Border Margin="0,7,0,0"/>
+<StackPanel Margin="0,0,0,8"><TextBlock Text="Ứng dụng được sửa và tự học" Style="{StaticResource title}" Margin="0,0,0,8"/><Border Style="{StaticResource separator}"/></StackPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Word" Margin="6,0,0,0" AutomationProperties.Name="Microsoft Word"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Microsoft Word" FontWeight="SemiBold" TextWrapping="Wrap"/></StackPanel></DockPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Browser" Margin="6,0,0,0" AutomationProperties.Name="Chrome và trình duyệt khác"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Chrome và trình duyệt khác" FontWeight="SemiBold" TextWrapping="Wrap"/></StackPanel></DockPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Chat" Margin="6,0,0,0" AutomationProperties.Name="Zalo và Messenger"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Zalo và Messenger" FontWeight="SemiBold" TextWrapping="Wrap"/><TextBlock Text="Phiên bản web theo cài đặt trình duyệt." Margin="0,2,0,0" TextWrapping="Wrap" Style="{StaticResource mutedText}"/></StackPanel></DockPanel>
+<DockPanel Margin="0,7,0,7" MinHeight="37">
+<CheckBox DockPanel.Dock="Right" Name="Others" Margin="6,0,0,0" AutomationProperties.Name="Các ứng dụng khác"/>
+<StackPanel VerticalAlignment="Center"><TextBlock Text="Các ứng dụng khác" FontWeight="SemiBold" TextWrapping="Wrap"/></StackPanel></DockPanel>
+<TextBlock Text="Mặc định bật cả bốn nhóm. Một số ô nhập không hỗ trợ đọc từ. App bỏ qua ô mật khẩu và ứng dụng trong Ngoại lệ." Style="{StaticResource mutedText}" TextWrapping="Wrap" Margin="0,7,0,0"/>
+   </StackPanel>
+  </Border>
+ </Grid></ScrollViewer>
+</Grid>
+</Grid>
+<DockPanel Grid.Row="2" Margin="31,0,31,0" LastChildFill="False">
+ <TextBlock Foreground="{DynamicResource clr5A7475}" FontSize="12" Text="Xử lý trên máy  ·  Không cần Internet"/>
+ <TextBlock Name="Counts" DockPanel.Dock="Right" Foreground="{DynamicResource clr5A7475}" FontSize="12"/>
+</DockPanel>
+</Grid>
+</Window>

@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Viết Đúng • Hỗ trợ web",
+  "version": "1.2.0",
+  "description": "Sửa chính tả tiếng Việt và tiếng Anh trong ô soạn thảo của thẻ bạn bật. Hoạt động trên máy.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Viết Đúng • Hỗ trợ web",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "16.png",
+      "32": "32.png",
+      "48": "48.png"
+    }
+  },
+  "icons": {
+    "16": "16.png",
+    "32": "32.png",
+    "48": "48.png",
+    "128": "128.png"
+  }
+}

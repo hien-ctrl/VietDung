@@ -1,0 +1,52 @@
+﻿VIẾT ĐÚNG 1.2   |   WINDOWS 10 VÀ 11
+Sửa tiếng Việt và tiếng Anh trên máy
+
+BẮT ĐẦU
+1. Thoát mọi bản Viết Đúng đang chạy, kể cả bản AI 2.0 hoặc 2.0.1. Nhấp phải biểu tượng cạnh đồng hồ rồi chọn Thoát. Nếu phiên bản cũ được mở cùng Windows, hãy tắt tùy chọn đó ở bản cũ trước khi bật cho bản mới.
+2. Giải nén gói tải về. Đặt VietDung-1.2.exe ở thư mục bạn muốn giữ lâu dài rồi nhấp đúp. Chỉ cần file này để chạy app Windows. Bản này chưa ký số, không yêu cầu quyền quản trị. Không tắt bảo vệ Windows.
+3. Giữ “Tự sửa khi gõ” ở trạng thái bật. Mặc định cả bốn nhóm ứng dụng đều bật. Trong ô Soạn thảo, gõ đnag rồi nhấn Space. Thử tiếp khôgn rồi nhấn Space. Bạn sẽ thấy “đang không ”. Với văn bản dán vào, nhấn “Sửa cả đoạn”.
+4. Nhấn “Thu xuống khay”. Thử gõ trong một tài liệu nháp ở ứng dụng khác. Nhấp đúp biểu tượng màu xanh cạnh đồng hồ để mở lại, nhấp phải để tạm dừng hoặc thoát. Nút X đóng ứng dụng.
+5. Chỉ bật “Cài đặt → Mở cùng Windows” nếu bạn muốn tự khởi động khi đăng nhập. App tạo lối tắt trong thư mục Startup của tài khoản hiện tại. Tắt tùy chọn trước khi di chuyển hoặc xóa file. Sau khi di chuyển có thể bật lại từ vị trí mới.
+
+PHÍM L VÀ 15 GIÂY
+• Sau khi từ được sửa và vẫn còn dấu cách, nhấn riêng phím L thường, không giữ Shift, không bật Caps Lock. Đợi khoảng 0,45 giây. Chữ l sẽ biến mất và lần sửa gần nhất được hoàn tác. Nhấn L lần nữa để lùi thêm.
+• Ví dụ, gõ “đnag ” rồi “khôgn ”. Kết quả là “đang không ”. Lần L đầu khôi phục “đang khôgn ”. Lần L kế tiếp khôi phục “đnag khôgn ”.
+• Muốn gõ “làm”, hãy gõ tiếp trong khoảng chờ. Nếu bạn thường dừng sau chữ l, vào Cài đặt để tắt phím L. Bạn có thể dùng nút Hoàn tác trong app.
+• Mỗi lần sửa có 15 giây riêng. Tối đa 32 lần gần nhất trong cùng ô. Để con trỏ ở cuối câu. Khi đổi ô, sửa chữ đã thay, đổi dòng, hết hạn hoặc ở quá xa đoạn vừa sửa, app có thể bỏ qua yêu cầu và giữ nguyên ký tự l. Hãy nhìn lại nội dung trước khi gửi.
+• Ctrl + Alt + F8 bật hoặc tạm dừng. Ctrl + Alt + Z là phím hoàn tác dự phòng. Cài đặt cho biết tổ hợp nào chỉ dùng được trong app nếu Windows không cho đăng ký phím tắt toàn hệ thống.
+
+TỰ HỌC SAU 2 LẦN BẠN SỬA
+• Ví dụ để thử trong Notepad hoặc ô Soạn thảo của Viết Đúng, gõ “sinh viêen ”, chọn riêng “viêen” rồi thay thành “viên” và nhấn Space. Trong Tự học → Từ thường sai, bạn sẽ thấy cặp viêen → viên và dòng Bạn sửa 1/2. Dùng một cặp khác nếu bạn đã thêm cặp này vào từ điển.
+• Gõ lại lỗi đó ở một chỗ khác và sửa lần nữa. Khi hiện 2/2, nhấn Ghi nhớ tại Từ thường sai hoặc Chờ duyệt. Lần sau khi nhấn Space, app sẽ tự áp dụng cặp này. Chỉ cặp được duyệt mới trở thành quy tắc. Số lần được cộng dồn qua các phiên trên cùng hồ sơ Windows.
+• Hãy sửa ngay trong cùng ô, tại vị trí cũ, trong 45 giây. Có thể dùng Backspace, Delete hoặc chọn một từ rồi gõ đè. Nhấn Space sau khi sửa là cách dễ nhận diện nhất. Nếu chưa muốn thêm dấu cách, để con trỏ sau từ vừa sửa và dừng gõ khoảng 1 giây.
+• Khi sửa trước lần nhấn Space đầu tiên ở ứng dụng ngoài, hãy để từ sai hiện trong khoảng nửa giây hoặc bôi đen từ đó một lát trước khi gõ đè. Nếu sửa quá nhanh, Windows có thể không kịp cho app thấy từ cũ. App có thể đối chiếu lại tối đa 5 vị trí từ gần đây trong cùng ô, kể cả sau dấu câu.
+• Chỉ cặp từ gần giống nhau mới được ghi nhận tự động. Việc tiếp tục gõ thêm chữ, dán cả đoạn, đổi ô, chuyển ứng dụng, đóng ô nhập hoặc gửi tin ngay có thể khiến app không xác định được từ cũ. Muốn bổ sung, vào Tự học, nhập từ sai và từ đúng vào hai ô cuối rồi nhấn Ghi nhận 1 lần. Nút này cũng dùng được với cụm ngắn.
+• “App sửa” chỉ là thống kê, không cộng vào hai lần bạn tự sửa. “Hoàn tác” được đếm riêng. Hoàn tác một cặp hai lần sẽ đề xuất Giữ nguyên để đưa từ đó vào Ngoại lệ. Di chuột lên số đếm để xem chi tiết.
+• Tắt công tắc Tự học để dừng thu thập cặp từ. “Xóa thống kê” xóa danh sách và số lượt, giữ từ điển riêng và ngoại lệ. Chọn “Bỏ qua” để không đề xuất lại cặp đó. Có thể thêm ngay một quy tắc trong Từ điển.
+• Sao lưu xuất từ điển, ngoại lệ và thống kê. Nhập bản sao hỗ trợ TSV của Viết Đúng 1.1, 1.2, 2.0 và 2.0.1. Khi có cùng cặp, app giữ số lần lớn hơn để tránh cộng trùng nếu nhập lại cùng tệp. Giữ bản sao ở nơi riêng tư.
+
+CÀI ĐẶT VÀ NGOẠI LỆ
+• Bật hoặc tắt từng nhóm quy tắc. Ví dụ “suy nghỉ” thành “suy nghĩ”, “uống sửa” thành “uống sữa”, “toi dang hoc” thành “tôi đang học”, “đc kh mik” thành “được không mình”, “teh” thành “the”.
+• Bản 1.2 dùng từ điển và các cụm từ theo ngữ cảnh. Đây không phải mô hình AI tổng quát. Có thể bỏ sót hoặc sửa nhầm. App không thay thế UniKey hoặc bộ gõ tiếng Việt. Nhấn Enter không tự kiểm tra từ cuối trước khi gửi.
+• Để giữ tên riêng, thêm từng từ vào “Ngoại lệ → Từ và tên riêng”. Với tên nhiều tiếng, có thể thêm riêng tiếng dễ bị sửa. Để bỏ qua cả ứng dụng, nhập tên tiến trình, ví dụ chrome.exe. Tìm tên trong tab Details của Task Manager.
+• Chế độ bảo vệ mã bỏ qua một số trình lập trình, cú pháp thông dụng, địa chỉ email, liên kết và đoạn giữa dấu nháy ngược. Không thể nhận diện mọi ngôn ngữ lập trình. Nên loại trừ riêng trình viết mã bạn hay dùng.
+• Zalo và Messenger bản web dùng công tắc trình duyệt. Bản desktop có công tắc riêng. App cần ô cho phép Windows xác định vị trí con trỏ và sửa được văn bản. Trang web, trình soạn thảo có định dạng, bộ gõ hoặc chương trình đặc quyền có thể không tương thích. Một lần sửa có thể làm thay đổi định dạng cục bộ. Nếu ô không tương thích, hãy tắt nhóm tương ứng và dùng ô Soạn thảo của app.
+• Phiên bản Word trên máy tính dùng giao diện tài liệu khi có thể. Chế độ bảo vệ, vùng khóa và văn bản đang chọn có thể không sửa được.
+
+TIỆN ÍCH WEB TÙY CHỌN
+Chỉ cần phần này khi app Windows không sửa được trong Chrome, Edge hoặc ô chat trên web.
+1. Tắt nhóm trình duyệt trong app Windows hoặc thêm chrome.exe / msedge.exe vào Ngoại lệ để tránh cả hai cùng sửa.
+2. Giữ nguyên thư mục Chrome-Edge sau khi giải nén. Mở chrome://extensions hoặc edge://extensions. Bật Chế độ dành cho nhà phát triển, chọn Tải tiện ích đã giải nén và chọn thư mục Chrome-Edge có manifest.json.
+3. Vào trang cần soạn thảo, nhấn biểu tượng Viết Đúng và chọn “Bật cho thẻ này”. Thử gõ một câu nháp, nhấn Space. Nhấn biểu tượng lần nữa để tắt hoặc tải lại trang. Tiện ích không yêu cầu quyền đọc mọi website.
+4. Tiện ích có công tắc Tự học riêng. Khi đang bật trên một thẻ, hãy chọn một từ gõ sai rồi gõ lại hoặc dùng Backspace để sửa. Nhấn Space sau khi thay. Mở biểu tượng tiện ích để xem số lần sửa. Sau hai lần, bạn có thể chọn Ghi nhớ trong thẻ.
+5. Dữ liệu của tiện ích chỉ ở trong thẻ đang dùng và không tự đồng bộ với app Windows. Trước khi tắt hoặc tải lại trang, chọn Xuất cặp từ .tsv, sau đó vào Tự học → Nhập bản sao trong app Windows. Muốn mang từ đã ghi nhớ từ Windows sang trình duyệt, nhập bản sao TSV trong tiện ích rồi chọn Áp dụng cho thẻ này.
+6. Tiện ích không yêu cầu quyền truy cập mọi trang web. Ô chat tùy biến, khung nhúng, trang nội bộ và trình nhập liệu chia nhỏ văn bản có thể không hoạt động. Không có chức năng tự gửi tin nhắn.
+
+DỮ LIỆU VÀ QUYỀN RIÊNG TƯ
+• Không có mô hình AI, API key hay kết nối dịch vụ AI. Bản 1.2 xử lý trên máy. App không sử dụng clipboard cho việc sửa nền, không lưu toàn bộ câu hoặc lịch sử phím. Khi bật Tự học, app dùng trạng thái thao tác chỉnh sửa và đọc phần chữ ngắn gần con trỏ khi dừng gõ. Mốc so sánh từ ở trong bộ nhớ tối đa 45 giây, chỉ cặp từ và số đếm được ghi vào hồ sơ cùng các tùy chọn.
+• Không phải mọi ô nhập đều cung cấp thông tin chính xác. Các ô được đánh dấu mật khẩu, ứng dụng nhạy cảm bị chặn và ngoại lệ sẽ bị bỏ qua. Hãy tạm dừng trước khi nhập dữ liệu nhạy cảm, đặc biệt trên web. Quyền truy cập dữ liệu của ứng dụng bạn đang dùng không thay đổi.
+• Hồ sơ nằm ở %LOCALAPPDATA%\VietDung\ho-so-1.2.tsv. Nếu chưa có hồ sơ 1.2, app đọc hồ sơ 1.1 nếu có và bật cả bốn nhóm ứng dụng. App giữ các ngoại lệ cá nhân và trạng thái công tắc Tự học. Không lấy cấu hình hoặc khóa của bản AI. Nếu từng tắt Tự học, hãy bật lại. Các lần chạy sau giữ cài đặt bạn chọn ở bản 1.2.
+• Để gỡ, tắt mở cùng Windows, thoát ở khay hệ thống, xóa tệp EXE và gỡ tiện ích nếu đã cài. Có thể sao lưu rồi xóa riêng hồ sơ 1.2. Bản cũ được giữ riêng.
+
+MÃ NGUỒN VÀ KIỂM THỬ
+Trong Ma-nguon, chạy build.cmd để biên dịch bằng C# và .NET Framework 4.8. Dùng build.cmd test rồi Test.exe để kiểm tra quy tắc, tự học, nhập hồ sơ và hoàn tác. Các tham số winlearn, winrichlearn, win, winrich, winpass, wpf thử trên cửa sổ riêng. Dùng build.cmd preview rồi Preview.exe để thử giao diện trên dữ liệu mẫu. Hai bài kiểm tra tiện ích bằng JavaScript dùng trường nhập mô phỏng. Không cần Node.js để dùng app hoặc tiện ích.
